@@ -1,17 +1,35 @@
-### 👩 About Me 
+# Habiba Mezguich
 
-Hi there, my name is Habiba Mezguich.
+**Product marketing for technical products.** I work where positioning, paid acquisition
+and the product itself meet — and I read the numbers myself instead of waiting for a report.
 
-I am a graduate of Esprit School of Business with a bachelor's degree in Business Information System. My academic journey seamlessly blends these disciplines, Web development, web design and digital mrketing – all areas that deeply align with my personal interests. This fusion of expertise allows me to innovate at the intersection of hard skills and soft skills, bridging intricate technological gaps.
+Recent work: **Elokencia** (AI meeting platform) and **INCYIA** (cybersecurity SaaS).
 
+---
 
-### 👨‍💻 Programming Languages : 
+### Selected work
 
-[![Angular Logo](https://www.vectorlogo.zone/logos/angular/angular-ar21.svg)](https://angular.com/)
-[![Laravel Logo](https://www.vectorlogo.zone/logos/laravel/laravel-ar21.svg)](https://laravel.com/)
-[![HTML Logo](https://www.vectorlogo.zone/logos/w3_html5/w3_html5-ar21.svg)](https://html.com/)
-[![CSS Logo](https://www.vectorlogo.zone/logos/w3_css/w3_css-ar21.svg)](https://css.com/)
-[![Bootstrap Logo](https://www.vectorlogo.zone/logos/getbootstrap/getbootstrap-ar21.svg)](https://bootstrap.com/)
-[![Python Logo](https://www.vectorlogo.zone/logos/python/python-ar21.svg)](https://python.com/)
-[![JavaScript Logo](https://www.vectorlogo.zone/logos/javascript/javascript-ar21.svg)](https://javascript.com/)
-[![NPM Logo](https://www.vectorlogo.zone/logos/npmjs/npmjs-ar21.svg)](https://npm.com/)
+- **[Portfolio](https://habiba-mezguich-portfolio.pages.dev)** — product stories, sales
+  materials, website design, product videos and go-to-market planning.
+- **[Elokencia Google Ads case study](https://github.com/Habibamezguich/elokencia-google-ads)**
+  — three campaigns, 79.7k impressions, 3.87% CTR at $0.19 CPC, plus a small Python toolkit
+  that analyses a Google Ads export and reports CTR, CPC and cost per thousand clicks.
+- **[elokencia.com](https://elokencia.com)** — the product and the landing page the ads point to.
+
+### What I do
+
+- Positioning and messaging for products that are hard to explain
+- Paid acquisition: campaign structure, tracking, and cost per outcome — not cost per click
+- Landing pages, product videos, sales decks and newsletters
+- Go-to-market planning, competitive research and customer interviews
+
+### Background
+
+Bachelor's in Business Information Systems, Esprit School of Business. That is why I can sit
+in a product meeting, build the campaign, and then check what it actually cost — rather than
+handing the last step to someone else.
+
+### Contact
+
+The fastest route is the contact section of my [portfolio](https://habiba-mezguich-portfolio.pages.dev).
+CV available on request.
