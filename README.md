@@ -1,15 +1,15 @@
-<a href="https://habiba-mezguich-portfolio.pages.dev"><img src="assets/banner.svg" width="100%" alt="Habiba Mezguich. I get marketing and technology pulling in the same direction. Product marketing and MarTech, with AI and data built in."></a>
+<a href="https://habiba-mezguich.pages.dev"><img src="assets/banner.svg" width="100%" alt="Habiba Mezguich. I get marketing and technology pulling in the same direction. Product marketing and MarTech, with AI and data built in."></a>
 
 I'm a product marketing and MarTech specialist based in Tunisia. I turn strategy into campaigns, content and automation that teams can use every day. My degree is in Business Information Systems, so I read the specification with engineers, then rewrite it for buyers.
 
-**Open to national and international opportunities.** [See my portfolio](https://habiba-mezguich-portfolio.pages.dev) or write to [habiba.mezguich@proton.me](mailto:habiba.mezguich@proton.me).
+**Open to national and international opportunities.** [See my portfolio](https://habiba-mezguich.pages.dev) or write to [habiba.mezguich@proton.me](mailto:habiba.mezguich@proton.me).
 
 ## Selected work
 
-<a href="https://habiba-mezguich-portfolio.pages.dev/#website-design"><img src="assets/card-landing-page-ads.webp" width="49%" alt="Elokencia: landing page and Google Ads. 3,090 clicks at $0.19 each."></a>
-<a href="https://habiba-mezguich-portfolio.pages.dev/#automation"><img src="assets/card-prospecting.webp" width="49%" alt="INCYIA: automated prospecting system. 5 emails that stop at the first reply."></a>
-<a href="https://habiba-mezguich-portfolio.pages.dev/#product-experience"><img src="assets/card-platform-redesign.webp" width="49%" alt="INCYIA: platform redesign. 28 screens in a clickable prototype."></a>
-<a href="https://habiba-mezguich-portfolio.pages.dev/#sales-enablement"><img src="assets/card-materials.webp" width="49%" alt="INCYIA and Elokencia: sales materials and newsletter. 1,868 followers in 3 months, organic."></a>
+<a href="https://habiba-mezguich.pages.dev/#website-design"><img src="assets/card-landing-page-ads.webp" width="49%" alt="Elokencia: landing page and Google Ads. 3,090 clicks at $0.19 each."></a>
+<a href="https://habiba-mezguich.pages.dev/#automation"><img src="assets/card-prospecting.webp" width="49%" alt="INCYIA: automated prospecting system. 5 emails that stop at the first reply."></a>
+<a href="https://habiba-mezguich.pages.dev/#product-experience"><img src="assets/card-platform-redesign.webp" width="49%" alt="INCYIA: platform redesign. 28 screens in a clickable prototype."></a>
+<a href="https://habiba-mezguich.pages.dev/#sales-enablement"><img src="assets/card-materials.webp" width="49%" alt="INCYIA and Elokencia: sales materials and newsletter. 1,868 followers in 3 months, organic."></a>
 
 ## Code you can open here
 
