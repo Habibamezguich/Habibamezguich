@@ -1,4 +1,4 @@
-<a href="https://habiba-mezguich-portfolio.pages.dev"><img src="assets/banner.webp" width="100%" alt="Habiba Mezguich. I get marketing and technology pulling in the same direction. Product marketing and MarTech, with AI and data built in."></a>
+<a href="https://habiba-mezguich-portfolio.pages.dev"><img src="assets/banner.svg" width="100%" alt="Habiba Mezguich. I get marketing and technology pulling in the same direction. Product marketing and MarTech, with AI and data built in."></a>
 
 I'm a product marketing and MarTech specialist based in Tunisia. I turn strategy into campaigns, content and automation that teams can use every day. My degree is in Business Information Systems, so I read the specification with engineers, then rewrite it for buyers.
 
