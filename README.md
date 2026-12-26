@@ -19,8 +19,8 @@ I'm a product marketing and MarTech specialist based in Tunisia. I turn strategy
 | [Campaign link checker](https://github.com/Habibamezguich/campaign-link-checker) | Finds the tagging mistakes that spoil Google Analytics reports. [Try it](https://habibamezguich.github.io/campaign-link-checker/). | JavaScript |
 | [A/B test calculator](https://github.com/Habibamezguich/ab-test-calculator) | Tells you if version B really won, in plain words. [Try it](https://habibamezguich.github.io/ab-test-calculator/). | JavaScript |
 | [Sbeh, a launch concept](https://github.com/Habibamezguich/sbeh-launch-concept) | A launch plan for an invented breakfast bar, with a budget simulator. [See it](https://habibamezguich.github.io/sbeh-launch-concept/). | HTML, CSS, JavaScript |
-| [KidZone, web app](https://github.com/Habibamezguich/AngularBabysitting-project) | A platform where parents find student babysitters. Student project, 2023. | Angular, TypeScript |
-| [KidZone, API](https://github.com/Habibamezguich/API-project) | Accounts, job offers and messages behind the web app. Student project, 2023. | Laravel, MySQL |
+| [KidZone, web app](https://github.com/Habibamezguich/AngularBabysitting-project) | My graduation project (PFE), 2023: a platform where parents find student babysitters. | Angular, TypeScript |
+| [KidZone, API](https://github.com/Habibamezguich/API-project) | The server of my graduation project: accounts, job offers and messages. | Laravel, MySQL |
 
 ## What I work with
 
