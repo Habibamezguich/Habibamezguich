@@ -2,7 +2,7 @@
 
 I'm a product marketing and MarTech specialist based in Tunisia. I turn strategy into campaigns, content and automation that teams can use every day. My degree is in Business Information Systems, so I read the specification with engineers, then rewrite it for buyers.
 
-**Open to my next role, in Tunisia or abroad.** [See my portfolio](https://habiba-mezguich-portfolio.pages.dev) or write to [habiba.mezguich@proton.me](mailto:habiba.mezguich@proton.me).
+**Open to national and international opportunities.** [See my portfolio](https://habiba-mezguich-portfolio.pages.dev) or write to [habiba.mezguich@proton.me](mailto:habiba.mezguich@proton.me).
 
 ## Selected work
 
