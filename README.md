@@ -1,35 +1,29 @@
-# Habiba Mezguich
+<a href="https://habiba-mezguich-portfolio.pages.dev"><img src="assets/banner.webp" width="100%" alt="Habiba Mezguich. I get marketing and technology pulling in the same direction. Product marketing and MarTech, with AI and data built in."></a>
 
-**Product marketing for technical products.** I work where positioning, paid acquisition
-and the product itself meet — and I read the numbers myself instead of waiting for a report.
+I'm a product marketing and MarTech specialist based in Tunisia. I turn strategy into campaigns, content and automation that teams can use every day. My degree is in Business Information Systems, so I read the specification with engineers, then rewrite it for buyers.
 
-Recent work: **Elokencia** (AI meeting platform) and **INCYIA** (cybersecurity SaaS).
+**Open to my next role, in Tunisia or abroad.** [See my portfolio](https://habiba-mezguich-portfolio.pages.dev) or write to [habiba.mezguich@proton.me](mailto:habiba.mezguich@proton.me).
 
----
+## Selected work
 
-### Selected work
+<a href="https://habiba-mezguich-portfolio.pages.dev/#website-design"><img src="assets/card-landing-page-ads.webp" width="49%" alt="Elokencia: landing page and Google Ads. 3,090 clicks at $0.19 each."></a>
+<a href="https://habiba-mezguich-portfolio.pages.dev/#automation"><img src="assets/card-prospecting.webp" width="49%" alt="INCYIA: automated prospecting system. 5 emails that stop at the first reply."></a>
+<a href="https://habiba-mezguich-portfolio.pages.dev/#product-experience"><img src="assets/card-platform-redesign.webp" width="49%" alt="INCYIA: platform redesign. 28 screens in a clickable prototype."></a>
+<a href="https://habiba-mezguich-portfolio.pages.dev/#sales-enablement"><img src="assets/card-materials.webp" width="49%" alt="INCYIA and Elokencia: sales materials and newsletter. 1,868 followers in 3 months, organic."></a>
 
-- **[Portfolio](https://habiba-mezguich-portfolio.pages.dev)** — product stories, sales
-  materials, website design, product videos and go-to-market planning.
-- **[Elokencia Google Ads case study](https://github.com/Habibamezguich/elokencia-google-ads)**
-  — three campaigns, 79.7k impressions, 3.87% CTR at $0.19 CPC, plus a small Python toolkit
-  that analyses a Google Ads export and reports CTR, CPC and cost per thousand clicks.
-- **[elokencia.com](https://elokencia.com)** — the product and the landing page the ads point to.
+## Code you can open here
 
-### What I do
+| Project | What it does | Built with |
+|---|---|---|
+| [Google Ads analysis](https://github.com/Habibamezguich/elokencia-google-ads) | Turns a Google Ads export into CTR, cost per click and a daily chart. Includes the Elokencia campaign as a case study. | Python, pandas |
+| [KidZone, web app](https://github.com/Habibamezguich/AngularBabysitting-project) | A platform where parents find student babysitters. Student project, 2023. | Angular, TypeScript |
+| [KidZone, API](https://github.com/Habibamezguich/API-project) | Accounts, job offers and messages behind the web app. Student project, 2023. | Laravel, MySQL |
 
-- Positioning and messaging for products that are hard to explain
-- Paid acquisition: campaign structure, tracking, and cost per outcome — not cost per click
-- Landing pages, product videos, sales decks and newsletters
-- Go-to-market planning, competitive research and customer interviews
+## What I work with
 
-### Background
+- **Market:** positioning, go-to-market, Google Ads
+- **Create:** decks, newsletters, landing pages, UI/UX
+- **Measure:** Tag Manager, Analytics, Microsoft Clarity
+- **Automate:** vibe coding with Claude, APIs, Apollo
 
-Bachelor's in Business Information Systems, Esprit School of Business. That is why I can sit
-in a product meeting, build the campaign, and then check what it actually cost — rather than
-handing the last step to someone else.
-
-### Contact
-
-The fastest route is the contact section of my [portfolio](https://habiba-mezguich-portfolio.pages.dev).
-CV available on request.
+Certified by Google, Semrush and LinkedIn.
