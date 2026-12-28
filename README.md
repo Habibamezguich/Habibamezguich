@@ -6,10 +6,10 @@ I'm a product marketing and MarTech specialist based in Tunisia. I turn strategy
 
 ## Selected work
 
-<a href="https://habiba-mezguich.pages.dev/#website-design"><img src="assets/card-landing-page-ads.webp" width="49%" alt="Elokencia: landing page and Google Ads. 3,090 clicks at $0.19 each."></a>
-<a href="https://habiba-mezguich.pages.dev/#automation"><img src="assets/card-prospecting.webp" width="49%" alt="INCYIA: automated prospecting system. 5 emails that stop at the first reply."></a>
-<a href="https://habiba-mezguich.pages.dev/#product-experience"><img src="assets/card-platform-redesign.webp" width="49%" alt="INCYIA: platform redesign. 28 screens in a clickable prototype."></a>
-<a href="https://habiba-mezguich.pages.dev/#sales-enablement"><img src="assets/card-materials.webp" width="49%" alt="INCYIA and Elokencia: sales materials and newsletter. 1,868 followers in 3 months, organic."></a>
+<a href="https://habiba-mezguich.pages.dev/landing-page-ads"><img src="assets/card-landing-page-ads.webp" width="49%" alt="Elokencia: landing page and Google Ads. 507 free trials from a $587 budget."></a>
+<a href="https://habiba-mezguich.pages.dev/prospecting"><img src="assets/card-prospecting.webp" width="49%" alt="INCYIA: automated prospecting system. 5 emails that stop at the first reply."></a>
+<a href="https://habiba-mezguich.pages.dev/platform-redesign"><img src="assets/card-platform-redesign.webp" width="49%" alt="INCYIA: platform redesign. 28 screens in a clickable prototype."></a>
+<a href="https://habiba-mezguich.pages.dev/materials"><img src="assets/card-materials.webp" width="49%" alt="INCYIA and Elokencia: sales materials and newsletter. 1,868 followers in 3 months, organic."></a>
 
 ## Code you can open here
 
@@ -27,6 +27,6 @@ I'm a product marketing and MarTech specialist based in Tunisia. I turn strategy
 - **Market:** positioning, go-to-market, Google Ads
 - **Create:** decks, newsletters, landing pages, UI/UX
 - **Measure:** Tag Manager, Analytics, Microsoft Clarity
-- **Automate:** vibe coding with Claude, APIs, Apollo
+- **Automate:** AI-assisted development with Claude, APIs, Apollo
 
 Certified by Google, Semrush and LinkedIn.
